@@ -1,0 +1,17 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Prompt-driven issue drafting"
+    url: "https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue.prompt.md"
+    about: "Use /issue when the right GitHub issue shape is still unclear or the work is broader than a lean manual form."
+  - name: "Epic or initiative planning"
+    url: "https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-epic.prompt.md"
+    about: "Use /issue-epic for umbrella planning that will split into design and implementation issues."
+  - name: "Design or spec issue"
+    url: "https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-spec.prompt.md"
+    about: "Use /issue-spec for shared abstractions, invariants, or subsystem guidance."
+  - name: "Implementation follow-up issue"
+    url: "https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-slice.prompt.md"
+    about: "Use /issue-slice for a bounded implementation issue beneath an approved epic or spec."
+  - name: "Convert approved tasks into issues"
+    url: "https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/spec-taskstoissues.prompt.md"
+    about: "Use /spec-taskstoissues when an approved tasks.md should become tracked GitHub issues instead of a manual form."

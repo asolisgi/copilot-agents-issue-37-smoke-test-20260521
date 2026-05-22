@@ -1,0 +1,56 @@
+name: "Report a broken, missing, or unsafe customization"
+description: "Use this form for broken behavior, missing steps, unclear structure, conflicting guidance, or unsafe GitHub-side-effect instructions."
+title: "[Report]: "
+body:
+  - type: dropdown
+    id: report_shape
+    attributes:
+      label: "What best describes the problem?"
+      options:
+        - "Broken or inconsistent output"
+        - "Missing critical workflow step"
+        - "Unclear or structurally broken artifact"
+        - "Conflicting guidance between surfaces"
+        - "Unsafe GitHub-side-effect guidance"
+    validations:
+      required: true
+  - type: input
+    id: artifact
+    attributes:
+      label: "Artifact, prompt, or workflow"
+      description: "Name the prompt, agent, skill, instruction, doc, or file path involved."
+      placeholder: ".github/prompts/spec-implement.prompt.md"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What is happening?"
+      description: "Describe the broken, missing, unclear, conflicting, or unsafe behavior."
+      placeholder: "The prompt says ..."
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: "Why does it matter?"
+      description: "Explain the user or maintainer impact, including blocked work or safety risk."
+      placeholder: "This blocks ..."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence, reproduction, or suggested correction"
+      description: "Include steps, examples, screenshots, or a concrete fix suggestion when you have them."
+      placeholder: "1. Run ..."
+    validations:
+      required: false
+  - type: input
+    id: related_guidance
+    attributes:
+      label: "Related guidance or issues"
+      description: "Link any related prompt, doc, spec, issue, PR, or discussion."
+      placeholder: "#123 or docs/prompt-library.md"
+    validations:
+      required: false

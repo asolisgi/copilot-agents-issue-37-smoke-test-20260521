@@ -1,0 +1,56 @@
+name: "Request a bounded change"
+description: "Use this form for a specific follow-up change with a clear outcome, reviewable acceptance criteria, and related work."
+title: "[Change Request]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a small, bounded change request.
+
+        For broader planning or design work, switch to the prompt-driven issue flows instead:
+
+        - [`/issue`](https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue.prompt.md) when the right issue shape is still unclear
+        - [`/issue-epic`](https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-epic.prompt.md) for an umbrella initiative
+        - [`/issue-spec`](https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-spec.prompt.md) for shared design or subsystem guidance
+        - [`/issue-slice`](https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/issue-slice.prompt.md) for one bounded implementation follow-up
+        - [`/spec-taskstoissues`](https://github.com/C3Idea/copilot-agents/blob/main/.github/prompts/spec-taskstoissues.prompt.md) when an approved `tasks.md` should become tracked GitHub issues
+  - type: input
+    id: desired_outcome
+    attributes:
+      label: "Desired outcome"
+      description: "State the bounded change you want to see."
+      placeholder: "Add ..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or gap"
+      description: "Explain what is missing, awkward, or inconsistent today."
+      placeholder: "Today ..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: "Proposed change"
+      description: "Describe the smallest useful change, including affected prompts, docs, or files when known."
+      placeholder: "Update ..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "List the independently reviewable outcomes for this change."
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: input
+    id: related_work
+    attributes:
+      label: "Related work"
+      description: "Link any related issue, spec, plan, task list, PR, or discussion that should stay aligned."
+      placeholder: "#123 or specs/12-example/spec.md"
+    validations:
+      required: false
